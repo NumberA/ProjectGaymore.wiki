@@ -1,6 +1,4 @@
-Welcome to the ProjectGaymore wiki!
-
-Here's some links to important Google Docs documents.
+## Google Docs Links
 
 [Brainstorming page](https://docs.google.com/document/d/1fWlYOV1csFyjdQM8Y6cmlT0TvM5bX_N16BLser6diBM/edit?usp=sharing)
 
